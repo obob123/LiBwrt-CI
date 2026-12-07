@@ -36,8 +36,10 @@ jobs:
       #max-parallel: 3
       matrix:
         CONFIG: [MEDIATEK-WIFI-YES, MEDIATEK-WIFI-NO]
-        SOURCE: [immortalwrt/immortalwrt]
-        BRANCH: [master]
+        #SOURCE: [immortalwrt/immortalwrt]
+        SOURCE: [chasey-dev/immortalwrt-mt798x-rebase]
+        BRANCH: [25.12]
+        #BRANCH: [master]
 
     #调用公用编译核心WRT-CORE.yml
     uses: ./.github/workflows/WRT-CORE.yml
