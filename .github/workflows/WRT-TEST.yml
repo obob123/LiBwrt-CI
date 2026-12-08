@@ -28,15 +28,15 @@ on:
           - X86
           - TEST
       SOURCE:
-        default: 'VIKINGYFY/immortalwrt'
+        default: 'immortalwrt/immortalwrt'
         required: true
         type: choice
         options:
-          - chasey-dev/immortalwrt-mt798x-rebase
-          - VIKINGYFY/immortalwrt
           - immortalwrt/immortalwrt
+          - VIKINGYFY/immortalwrt
+          - chasey-dev/immortalwrt-mt798x-rebase
       BRANCH:
-        default: 'owrt'
+        default: 'openwrt-24.10'
         required: true
         type: string
       PACKAGE:
